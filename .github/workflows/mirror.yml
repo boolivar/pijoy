@@ -12,7 +12,5 @@ jobs:
   codeberg:
     if: github.ref == 'refs/heads/master'
     uses: boolivar/repo-sync/.github/workflows/codeberg.yml@v1
-    with:
-      mirror: false
     secrets:
       token: ${{ secrets.CODEBERG_TOKEN }}
